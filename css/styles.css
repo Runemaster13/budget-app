@@ -1,0 +1,16 @@
+/* Budget Tracker styles */
+
+/* A small reset so every browser starts from the same place */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+/* TODO: add your colors as CSS variables on :root */
